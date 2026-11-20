@@ -1,0 +1,25 @@
+body {
+    background-color: gray;
+}
+* {
+    margin: 0%;
+}
+.Intro {
+    margin-top: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    color: whitesmoke;
+    display: block;
+    border-style: solid;
+    border-radius: 10px;
+    border-color: white;
+    width: 400px;
+    height: 500px;
+    justify-self: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    background-image: url('Images/awwwh.png');
+}
+b {
+    font-size: 50px;
+}
