@@ -32,6 +32,7 @@
         <nav>
             <img src="Images/Placeholderimg.png" alt="Placeholder">
             <a href="Index.php">Home</a>
+            
         </nav>
     </header>
 </body>
